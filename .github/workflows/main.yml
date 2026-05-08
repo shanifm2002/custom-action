@@ -1,0 +1,14 @@
+name: my-workflow
+on:
+  workflow_dispatch:
+  push:
+    branches: 
+      - main
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test-action
+        run: shanifm2002/main-action@v1
+  
+       
